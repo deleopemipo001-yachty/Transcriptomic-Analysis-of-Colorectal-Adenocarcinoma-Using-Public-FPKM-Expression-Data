@@ -1,4 +1,6 @@
-## Version 1.1 correction (November 2026)
+# Transcriptomic Analysis of Colorectal Adenocarcinoma Using Public FPKM Expression Data
+
+Version 1.1 correction (November 2026)
 
 The analysis in this repository was reproduced exactly in an open, version-pinned Snakemake workflow: [snakemake-rnaseq-de](https://github.com/deleopemipo001-yachty/snakemake-rnaseq-de). The differential expression results did not change (12,407 genes tested; 927 DEGs: 440 up, 487 down), but the reproduction revealed errors in how the preprint described the analysis. Version 1.1 corrects them:
 
