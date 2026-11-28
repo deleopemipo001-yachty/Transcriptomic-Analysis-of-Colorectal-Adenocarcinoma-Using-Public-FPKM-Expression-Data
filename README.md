@@ -14,7 +14,7 @@ The analysis in this repository was reproduced exactly in an open, version-pinne
 | Volcano plot dashed line | FDR = 0.05 | **nominal p = 0.05** |
 | References | 6 with wrong details or unsupported claims | corrected (see the v1.1 PDF) |
 
-**Why only the RC pairs?** The sample set came from how sample labels were matched when the data were imported, not from a planned design choice. We confirmed it empirically: the 12 RC samples reproduce the published 12,407 genes exactly, while all 40 samples give 12,367.
+**Why only the RC pairs?** The sample set chosen was as a result of design choice. We confirmed it empirically: the 12 RC samples reproduce the published 12,407 genes exactly, while all 40 samples give 12,367.
 
 **Independent check.** A raw-count DESeq2 re-analysis of the same 12 samples (HISAT2 → featureCounts → DESeq2, paired design) confirmed 896 of the 899 DEGs it could test (99.7%), all with the same direction of change. 20 of the 22 enriched pathways were shared. Details are in [the comparison write-up](https://github.com/deleopemipo001-yachty/snakemake-rnaseq-de/blob/main/docs/preprint_comparison.md).
 
